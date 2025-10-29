@@ -1,0 +1,36 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(red, green, blue);
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 200px;
+    background-color: bisque;
+    padding: 10px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+#color-box{
+    width: 100px;
+    padding:10px;
+    height:auto;
+    background-color: rgb(16, 75, 112);
+    border-radius: 10px;
+}
+#change-color-btn{
+    padding: 10px;
+    margin: 5px;
+    width: auto;
+    height: auto;
+    background-color: brown;
+    border-radius: 10px;
+    cursor:pointer;
+}
+
